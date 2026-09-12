@@ -1,0 +1,28 @@
+[
+  {
+    "id": "target-local-qa",
+    "name": "Local Dashboard QA",
+    "target": "127.0.0.1",
+    "scope_type": "In-Scope",
+    "ports": "8501,8888",
+    "notes": "Streamlit Control Center (:8501) and HexStrike AI Server (:8888)",
+    "tags": [
+      "local",
+      "qa",
+      "whitebox"
+    ]
+  },
+  {
+    "id": "target-example-test",
+    "name": "Example Web Target",
+    "target": "example.com",
+    "scope_type": "In-Scope",
+    "ports": "80,443",
+    "notes": "Public IANA example domain for safe workflow verification",
+    "tags": [
+      "web",
+      "recon",
+      "external"
+    ]
+  }
+]

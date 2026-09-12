@@ -1,0 +1,2725 @@
+[
+  {
+    "tool": "nmap",
+    "route": "/api/tools/nmap",
+    "binary": "nmap",
+    "installed": true,
+    "bin_path": "/usr/bin/nmap",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "scan_type",
+        "\"-sCV\""
+      ],
+      [
+        "ports",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"-T4 -Pn\""
+      ],
+      [
+        "use_recovery",
+        "True"
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "gobuster",
+    "route": "/api/tools/gobuster",
+    "binary": "gobuster",
+    "installed": true,
+    "bin_path": "/usr/bin/gobuster",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "mode",
+        "\"dir\""
+      ],
+      [
+        "wordlist",
+        "\"/usr/share/wordlists/dirb/common.txt\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ],
+      [
+        "use_recovery",
+        "True"
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "nuclei",
+    "route": "/api/tools/nuclei",
+    "binary": "nuclei",
+    "installed": true,
+    "bin_path": "/usr/bin/nuclei",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "severity",
+        "\"\""
+      ],
+      [
+        "tags",
+        "\"\""
+      ],
+      [
+        "template",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ],
+      [
+        "use_recovery",
+        "True"
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "prowler",
+    "route": "/api/tools/prowler",
+    "binary": "prowler",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "provider",
+        "\"aws\""
+      ],
+      [
+        "profile",
+        "\"default\""
+      ],
+      [
+        "region",
+        "\"\""
+      ],
+      [
+        "checks",
+        "\"\""
+      ],
+      [
+        "output_dir",
+        "\"/tmp/prowler_output\""
+      ],
+      [
+        "output_format",
+        "\"json\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "command = f\"prowler {provider}\"",
+      "command += f\" --profile {profile}\"",
+      "command += f\" --region {region}\"",
+      "command += f\" --checks {checks}\"",
+      "command += f\" --output-directory {output_dir}\"",
+      "command += f\" --output-format {output_format}\"",
+      "command += f\" {additional_args}\"",
+      "result = execute_command(command)"
+    ]
+  },
+  {
+    "tool": "trivy",
+    "route": "/api/tools/trivy",
+    "binary": "trivy",
+    "installed": true,
+    "bin_path": "/usr/bin/trivy",
+    "params": [
+      [
+        "scan_type",
+        "\"image\""
+      ],
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "output_format",
+        "\"json\""
+      ],
+      [
+        "severity",
+        "\"\""
+      ],
+      [
+        "output_file",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "scout-suite",
+    "route": "/api/tools/scout-suite",
+    "binary": "scout",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "provider",
+        "\"aws\""
+      ],
+      [
+        "profile",
+        "\"default\""
+      ],
+      [
+        "report_dir",
+        "\"/tmp/scout-suite\""
+      ],
+      [
+        "services",
+        "\"\""
+      ],
+      [
+        "exceptions",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "command = f\"scout {provider}\"",
+      "command += f\" --profile {profile}\"",
+      "command += f\" --services {services}\"",
+      "command += f\" --exceptions {exceptions}\"",
+      "command += f\" --report-dir {report_dir}\"",
+      "command += f\" {additional_args}\"",
+      "result = execute_command(command)"
+    ]
+  },
+  {
+    "tool": "cloudmapper",
+    "route": "/api/tools/cloudmapper",
+    "binary": "cloudmapper",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "action",
+        "\"collect\""
+      ],
+      [
+        "account",
+        "\"\""
+      ],
+      [
+        "config",
+        "\"config.json\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "pacu",
+    "route": "/api/tools/pacu",
+    "binary": "pacu",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "session_name",
+        "\"hexstrike_session\""
+      ],
+      [
+        "modules",
+        "\"\""
+      ],
+      [
+        "data_services",
+        "\"\""
+      ],
+      [
+        "regions",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "commands = []",
+      "command_file = \"/tmp/pacu_commands.txt\"",
+      "command = f\"pacu < {command_file}\"",
+      "command += f\" {additional_args}\"",
+      "result = execute_command(command)"
+    ]
+  },
+  {
+    "tool": "kube-hunter",
+    "route": "/api/tools/kube-hunter",
+    "binary": "kube-hunter",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "remote",
+        "\"\""
+      ],
+      [
+        "cidr",
+        "\"\""
+      ],
+      [
+        "interface",
+        "\"\""
+      ],
+      [
+        "active",
+        "False"
+      ],
+      [
+        "report",
+        "\"json\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "command = \"kube-hunter\"",
+      "command += f\" --remote {target}\"",
+      "command += f\" --remote {remote}\"",
+      "command += f\" --cidr {cidr}\"",
+      "command += f\" --interface {interface}\"",
+      "command += \" --pod\"",
+      "command += \" --active\"",
+      "command += f\" --report {report}\"",
+      "command += f\" {additional_args}\"",
+      "result = execute_command(command)"
+    ]
+  },
+  {
+    "tool": "kube-bench",
+    "route": "/api/tools/kube-bench",
+    "binary": "kube-bench",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "targets",
+        "\"\""
+      ],
+      [
+        "version",
+        "\"\""
+      ],
+      [
+        "config_dir",
+        "\"\""
+      ],
+      [
+        "output_format",
+        "\"json\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "command = \"kube-bench\"",
+      "command += f\" --targets {targets}\"",
+      "command += f\" --version {version}\"",
+      "command += f\" --config-dir {config_dir}\"",
+      "command += f\" --outputfile /tmp/kube-bench-results.{output_format} --json\"",
+      "command += f\" {additional_args}\"",
+      "result = execute_command(command)"
+    ]
+  },
+  {
+    "tool": "docker-bench-security",
+    "route": "/api/tools/docker-bench-security",
+    "binary": "docker-bench-security",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "checks",
+        "\"\""
+      ],
+      [
+        "exclude",
+        "\"\""
+      ],
+      [
+        "output_file",
+        "\"/tmp/docker-bench-results.json\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "command = \"docker-bench-security\"",
+      "command += f\" -c {checks}\"",
+      "command += f\" -e {exclude}\"",
+      "command += f\" -l {output_file}\"",
+      "command += f\" {additional_args}\"",
+      "result = execute_command(command)"
+    ]
+  },
+  {
+    "tool": "clair",
+    "route": "/api/tools/clair",
+    "binary": "clair",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "image",
+        "\"\""
+      ],
+      [
+        "config",
+        "\"/etc/clair/config.yaml\""
+      ],
+      [
+        "output_format",
+        "\"json\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "falco",
+    "route": "/api/tools/falco",
+    "binary": "timeout",
+    "installed": true,
+    "bin_path": "/usr/bin/timeout",
+    "params": [
+      [
+        "config_file",
+        "\"/etc/falco/falco.yaml\""
+      ],
+      [
+        "rules_file",
+        "\"\""
+      ],
+      [
+        "output_format",
+        "\"json\""
+      ],
+      [
+        "duration",
+        "60"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "command = f\"timeout {duration} falco\"",
+      "command += f\" --config {config_file}\"",
+      "command += f\" --rules {rules_file}\"",
+      "command += \" --json\"",
+      "command += f\" {additional_args}\"",
+      "result = execute_command(command)"
+    ]
+  },
+  {
+    "tool": "checkov",
+    "route": "/api/tools/checkov",
+    "binary": "checkov",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "directory",
+        "\".\""
+      ],
+      [
+        "framework",
+        "\"\""
+      ],
+      [
+        "check",
+        "\"\""
+      ],
+      [
+        "skip_check",
+        "\"\""
+      ],
+      [
+        "output_format",
+        "\"json\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "command = f\"checkov -d {directory}\"",
+      "command += f\" --framework {framework}\"",
+      "command += f\" --check {check}\"",
+      "command += f\" --skip-check {skip_check}\"",
+      "command += f\" --output {output_format}\"",
+      "command += f\" {additional_args}\"",
+      "result = execute_command(command)"
+    ]
+  },
+  {
+    "tool": "terrascan",
+    "route": "/api/tools/terrascan",
+    "binary": "terrascan",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "scan_type",
+        "\"all\""
+      ],
+      [
+        "iac_dir",
+        "\".\""
+      ],
+      [
+        "policy_type",
+        "\"\""
+      ],
+      [
+        "output_format",
+        "\"json\""
+      ],
+      [
+        "severity",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "command = f\"terrascan scan -t {scan_type} -d {iac_dir}\"",
+      "command += f\" -p {policy_type}\"",
+      "command += f\" -o {output_format}\"",
+      "command += f\" --severity {severity}\"",
+      "command += f\" {additional_args}\"",
+      "result = execute_command(command)"
+    ]
+  },
+  {
+    "tool": "dirb",
+    "route": "/api/tools/dirb",
+    "binary": "dirb",
+    "installed": true,
+    "bin_path": "/usr/bin/dirb",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "wordlist",
+        "\"/usr/share/wordlists/dirb/common.txt\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "nikto",
+    "route": "/api/tools/nikto",
+    "binary": "nikto",
+    "installed": true,
+    "bin_path": "/usr/bin/nikto",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "sqlmap",
+    "route": "/api/tools/sqlmap",
+    "binary": "sqlmap",
+    "installed": true,
+    "bin_path": "/usr/bin/sqlmap",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "data",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "metasploit",
+    "route": "/api/tools/metasploit",
+    "binary": "metasploit",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "module",
+        "\"\""
+      ],
+      [
+        "options",
+        "{}"
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "hydra",
+    "route": "/api/tools/hydra",
+    "binary": "hydra",
+    "installed": true,
+    "bin_path": "/usr/bin/hydra",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "service",
+        "\"\""
+      ],
+      [
+        "username",
+        "\"\""
+      ],
+      [
+        "username_file",
+        "\"\""
+      ],
+      [
+        "password",
+        "\"\""
+      ],
+      [
+        "password_file",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "john",
+    "route": "/api/tools/john",
+    "binary": "john",
+    "installed": true,
+    "bin_path": "/usr/sbin/john",
+    "params": [
+      [
+        "hash_file",
+        "\"\""
+      ],
+      [
+        "wordlist",
+        "\"/usr/share/wordlists/rockyou.txt\""
+      ],
+      [
+        "format",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "wpscan",
+    "route": "/api/tools/wpscan",
+    "binary": "wpscan",
+    "installed": true,
+    "bin_path": "/usr/bin/wpscan",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "enum4linux",
+    "route": "/api/tools/enum4linux",
+    "binary": "enum4linux",
+    "installed": true,
+    "bin_path": "/usr/bin/enum4linux",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"-a\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "ffuf",
+    "route": "/api/tools/ffuf",
+    "binary": "ffuf",
+    "installed": true,
+    "bin_path": "/usr/bin/ffuf",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "wordlist",
+        "\"/usr/share/wordlists/dirb/common.txt\""
+      ],
+      [
+        "mode",
+        "\"directory\""
+      ],
+      [
+        "match_codes",
+        "\"200,204,301,302,307,401,403\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "netexec",
+    "route": "/api/tools/netexec",
+    "binary": "netexec",
+    "installed": true,
+    "bin_path": "/usr/bin/netexec",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "protocol",
+        "\"smb\""
+      ],
+      [
+        "username",
+        "\"\""
+      ],
+      [
+        "password",
+        "\"\""
+      ],
+      [
+        "hash",
+        "\"\""
+      ],
+      [
+        "module",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "amass",
+    "route": "/api/tools/amass",
+    "binary": "amass",
+    "installed": true,
+    "bin_path": "/usr/bin/amass",
+    "params": [
+      [
+        "domain",
+        "\"\""
+      ],
+      [
+        "mode",
+        "\"enum\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "hashcat",
+    "route": "/api/tools/hashcat",
+    "binary": "hashcat",
+    "installed": true,
+    "bin_path": "/usr/bin/hashcat",
+    "params": [
+      [
+        "hash_file",
+        "\"\""
+      ],
+      [
+        "hash_type",
+        "\"\""
+      ],
+      [
+        "attack_mode",
+        "\"0\""
+      ],
+      [
+        "wordlist",
+        "\"/usr/share/wordlists/rockyou.txt\""
+      ],
+      [
+        "mask",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "subfinder",
+    "route": "/api/tools/subfinder",
+    "binary": "subfinder",
+    "installed": true,
+    "bin_path": "/usr/bin/subfinder",
+    "params": [
+      [
+        "domain",
+        "\"\""
+      ],
+      [
+        "silent",
+        "True"
+      ],
+      [
+        "all_sources",
+        "False"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "smbmap",
+    "route": "/api/tools/smbmap",
+    "binary": "smbmap",
+    "installed": true,
+    "bin_path": "/usr/bin/smbmap",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "username",
+        "\"\""
+      ],
+      [
+        "password",
+        "\"\""
+      ],
+      [
+        "domain",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "rustscan",
+    "route": "/api/tools/rustscan",
+    "binary": "rustscan",
+    "installed": true,
+    "bin_path": "/usr/bin/rustscan",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "ports",
+        "\"\""
+      ],
+      [
+        "ulimit",
+        "5000"
+      ],
+      [
+        "batch_size",
+        "4500"
+      ],
+      [
+        "timeout",
+        "1500"
+      ],
+      [
+        "scripts",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "masscan",
+    "route": "/api/tools/masscan",
+    "binary": "masscan",
+    "installed": true,
+    "bin_path": "/usr/bin/masscan",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "ports",
+        "\"1-65535\""
+      ],
+      [
+        "rate",
+        "1000"
+      ],
+      [
+        "interface",
+        "\"\""
+      ],
+      [
+        "router_mac",
+        "\"\""
+      ],
+      [
+        "source_ip",
+        "\"\""
+      ],
+      [
+        "banners",
+        "False"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "nmap-advanced",
+    "route": "/api/tools/nmap-advanced",
+    "binary": "nmap-advanced",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "scan_type",
+        "\"-sS\""
+      ],
+      [
+        "ports",
+        "\"\""
+      ],
+      [
+        "timing",
+        "\"T4\""
+      ],
+      [
+        "nse_scripts",
+        "\"\""
+      ],
+      [
+        "os_detection",
+        "False"
+      ],
+      [
+        "version_detection",
+        "False"
+      ],
+      [
+        "aggressive",
+        "False"
+      ],
+      [
+        "stealth",
+        "False"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "autorecon",
+    "route": "/api/tools/autorecon",
+    "binary": "autorecon",
+    "installed": true,
+    "bin_path": "/usr/bin/autorecon",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "output_dir",
+        "\"/tmp/autorecon\""
+      ],
+      [
+        "port_scans",
+        "\"top-100-ports\""
+      ],
+      [
+        "service_scans",
+        "\"default\""
+      ],
+      [
+        "heartbeat",
+        "60"
+      ],
+      [
+        "timeout",
+        "300"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "enum4linux-ng",
+    "route": "/api/tools/enum4linux-ng",
+    "binary": "enum4linux-ng",
+    "installed": true,
+    "bin_path": "/usr/bin/enum4linux-ng",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "username",
+        "\"\""
+      ],
+      [
+        "password",
+        "\"\""
+      ],
+      [
+        "domain",
+        "\"\""
+      ],
+      [
+        "shares",
+        "True"
+      ],
+      [
+        "users",
+        "True"
+      ],
+      [
+        "groups",
+        "True"
+      ],
+      [
+        "policy",
+        "True"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "rpcclient",
+    "route": "/api/tools/rpcclient",
+    "binary": "rpcclient",
+    "installed": true,
+    "bin_path": "/usr/bin/rpcclient",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "username",
+        "\"\""
+      ],
+      [
+        "password",
+        "\"\""
+      ],
+      [
+        "domain",
+        "\"\""
+      ],
+      [
+        "commands",
+        "\"enumdomusers;enumdomgroups;querydominfo\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "commands = params.get(\"commands\", \"enumdomusers;enumdomgroups;querydominfo\")"
+    ]
+  },
+  {
+    "tool": "nbtscan",
+    "route": "/api/tools/nbtscan",
+    "binary": "nbtscan",
+    "installed": true,
+    "bin_path": "/usr/bin/nbtscan",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "verbose",
+        "False"
+      ],
+      [
+        "timeout",
+        "2"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "arp-scan",
+    "route": "/api/tools/arp-scan",
+    "binary": "arp-scan",
+    "installed": true,
+    "bin_path": "/usr/sbin/arp-scan",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "interface",
+        "\"\""
+      ],
+      [
+        "local_network",
+        "False"
+      ],
+      [
+        "timeout",
+        "500"
+      ],
+      [
+        "retry",
+        "3"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "responder",
+    "route": "/api/tools/responder",
+    "binary": "responder",
+    "installed": true,
+    "bin_path": "/usr/sbin/responder",
+    "params": [
+      [
+        "interface",
+        "\"eth0\""
+      ],
+      [
+        "analyze",
+        "False"
+      ],
+      [
+        "wpad",
+        "True"
+      ],
+      [
+        "force_wpad_auth",
+        "False"
+      ],
+      [
+        "fingerprint",
+        "False"
+      ],
+      [
+        "duration",
+        "300"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "volatility",
+    "route": "/api/tools/volatility",
+    "binary": "volatility",
+    "installed": true,
+    "bin_path": "/usr/local/bin/volatility",
+    "params": [
+      [
+        "memory_file",
+        "\"\""
+      ],
+      [
+        "plugin",
+        "\"\""
+      ],
+      [
+        "profile",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "msfvenom",
+    "route": "/api/tools/msfvenom",
+    "binary": "msfvenom",
+    "installed": true,
+    "bin_path": "/usr/bin/msfvenom",
+    "params": [
+      [
+        "payload",
+        "\"\""
+      ],
+      [
+        "format",
+        "\"\""
+      ],
+      [
+        "output_file",
+        "\"\""
+      ],
+      [
+        "encoder",
+        "\"\""
+      ],
+      [
+        "iterations",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "gdb",
+    "route": "/api/tools/gdb",
+    "binary": "gdb",
+    "installed": true,
+    "bin_path": "/usr/bin/gdb",
+    "params": [
+      [
+        "binary",
+        "\"\""
+      ],
+      [
+        "commands",
+        "\"\""
+      ],
+      [
+        "script_file",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "commands = params.get(\"commands\", \"\")"
+    ]
+  },
+  {
+    "tool": "radare2",
+    "route": "/api/tools/radare2",
+    "binary": "radare2",
+    "installed": true,
+    "bin_path": "/usr/bin/radare2",
+    "params": [
+      [
+        "binary",
+        "\"\""
+      ],
+      [
+        "commands",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "commands = params.get(\"commands\", \"\")"
+    ]
+  },
+  {
+    "tool": "binwalk",
+    "route": "/api/tools/binwalk",
+    "binary": "binwalk",
+    "installed": true,
+    "bin_path": "/usr/bin/binwalk",
+    "params": [
+      [
+        "file_path",
+        "\"\""
+      ],
+      [
+        "extract",
+        "False"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "ropgadget",
+    "route": "/api/tools/ropgadget",
+    "binary": "ropgadget",
+    "installed": true,
+    "bin_path": "/usr/local/bin/ropgadget",
+    "params": [
+      [
+        "binary",
+        "\"\""
+      ],
+      [
+        "gadget_type",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "checksec",
+    "route": "/api/tools/checksec",
+    "binary": "checksec",
+    "installed": true,
+    "bin_path": "/usr/local/bin/checksec",
+    "params": [
+      [
+        "binary",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "xxd",
+    "route": "/api/tools/xxd",
+    "binary": "xxd",
+    "installed": true,
+    "bin_path": "/usr/bin/xxd",
+    "params": [
+      [
+        "file_path",
+        "\"\""
+      ],
+      [
+        "offset",
+        "\"0\""
+      ],
+      [
+        "length",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "strings",
+    "route": "/api/tools/strings",
+    "binary": "strings",
+    "installed": true,
+    "bin_path": "/usr/bin/strings",
+    "params": [
+      [
+        "file_path",
+        "\"\""
+      ],
+      [
+        "min_len",
+        "4"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "objdump",
+    "route": "/api/tools/objdump",
+    "binary": "objdump",
+    "installed": true,
+    "bin_path": "/usr/bin/objdump",
+    "params": [
+      [
+        "binary",
+        "\"\""
+      ],
+      [
+        "disassemble",
+        "True"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "ghidra",
+    "route": "/api/tools/ghidra",
+    "binary": "ghidra",
+    "installed": true,
+    "bin_path": "/usr/bin/ghidra",
+    "params": [
+      [
+        "binary",
+        "\"\""
+      ],
+      [
+        "project_name",
+        "\"hexstrike_analysis\""
+      ],
+      [
+        "script_file",
+        "\"\""
+      ],
+      [
+        "analysis_timeout",
+        "300"
+      ],
+      [
+        "output_format",
+        "\"xml\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "pwntools",
+    "route": "/api/tools/pwntools",
+    "binary": "pwntools",
+    "installed": true,
+    "bin_path": "/usr/local/bin/pwntools",
+    "params": [
+      [
+        "script_content",
+        "\"\""
+      ],
+      [
+        "target_binary",
+        "\"\""
+      ],
+      [
+        "target_host",
+        "\"\""
+      ],
+      [
+        "target_port",
+        "0"
+      ],
+      [
+        "exploit_type",
+        "\"local\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "one-gadget",
+    "route": "/api/tools/one-gadget",
+    "binary": "one-gadget",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "libc_path",
+        "\"\""
+      ],
+      [
+        "level",
+        "1"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "libc-database",
+    "route": "/api/tools/libc-database",
+    "binary": "libc-database",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "action",
+        "\"find\""
+      ],
+      [
+        "symbols",
+        "\"\""
+      ],
+      [
+        "libc_id",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "gdb-peda",
+    "route": "/api/tools/gdb-peda",
+    "binary": "gdb-peda",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "binary",
+        "\"\""
+      ],
+      [
+        "commands",
+        "\"\""
+      ],
+      [
+        "attach_pid",
+        "0"
+      ],
+      [
+        "core_file",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": [
+      "commands = params.get(\"commands\", \"\")"
+    ]
+  },
+  {
+    "tool": "angr",
+    "route": "/api/tools/angr",
+    "binary": "angr",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "binary",
+        "\"\""
+      ],
+      [
+        "script_content",
+        "\"\""
+      ],
+      [
+        "find_address",
+        "\"\""
+      ],
+      [
+        "avoid_addresses",
+        "\"\""
+      ],
+      [
+        "analysis_type",
+        "\"symbolic\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "ropper",
+    "route": "/api/tools/ropper",
+    "binary": "ropper",
+    "installed": true,
+    "bin_path": "/usr/bin/ropper",
+    "params": [
+      [
+        "binary",
+        "\"\""
+      ],
+      [
+        "gadget_type",
+        "\"rop\""
+      ],
+      [
+        "quality",
+        "1"
+      ],
+      [
+        "arch",
+        "\"\""
+      ],
+      [
+        "search_string",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "pwninit",
+    "route": "/api/tools/pwninit",
+    "binary": "pwninit",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "binary",
+        "\"\""
+      ],
+      [
+        "libc",
+        "\"\""
+      ],
+      [
+        "ld",
+        "\"\""
+      ],
+      [
+        "template_type",
+        "\"python\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "feroxbuster",
+    "route": "/api/tools/feroxbuster",
+    "binary": "feroxbuster",
+    "installed": true,
+    "bin_path": "/usr/bin/feroxbuster",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "wordlist",
+        "\"/usr/share/wordlists/dirb/common.txt\""
+      ],
+      [
+        "threads",
+        "10"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "dotdotpwn",
+    "route": "/api/tools/dotdotpwn",
+    "binary": "dotdotpwn",
+    "installed": true,
+    "bin_path": "/usr/bin/dotdotpwn",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "module",
+        "\"http\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "xsser",
+    "route": "/api/tools/xsser",
+    "binary": "xsser",
+    "installed": true,
+    "bin_path": "/usr/bin/xsser",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "params",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "wfuzz",
+    "route": "/api/tools/wfuzz",
+    "binary": "wfuzz",
+    "installed": true,
+    "bin_path": "/usr/bin/wfuzz",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "wordlist",
+        "\"/usr/share/wordlists/dirb/common.txt\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "dirsearch",
+    "route": "/api/tools/dirsearch",
+    "binary": "dirsearch",
+    "installed": true,
+    "bin_path": "/usr/bin/dirsearch",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "extensions",
+        "\"php,html,js,txt,xml,json\""
+      ],
+      [
+        "wordlist",
+        "\"/usr/share/wordlists/dirsearch/common.txt\""
+      ],
+      [
+        "threads",
+        "30"
+      ],
+      [
+        "recursive",
+        "False"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "katana",
+    "route": "/api/tools/katana",
+    "binary": "katana",
+    "installed": true,
+    "bin_path": "/usr/local/bin/katana",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "depth",
+        "3"
+      ],
+      [
+        "js_crawl",
+        "True"
+      ],
+      [
+        "form_extraction",
+        "True"
+      ],
+      [
+        "output_format",
+        "\"json\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "gau",
+    "route": "/api/tools/gau",
+    "binary": "gau",
+    "installed": true,
+    "bin_path": "/usr/local/bin/gau",
+    "params": [
+      [
+        "domain",
+        "\"\""
+      ],
+      [
+        "providers",
+        "\"wayback,commoncrawl,otx,urlscan\""
+      ],
+      [
+        "include_subs",
+        "True"
+      ],
+      [
+        "blacklist",
+        "\"png,jpg,gif,jpeg,swf,woff,svg,pdf,css,ico\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "waybackurls",
+    "route": "/api/tools/waybackurls",
+    "binary": "waybackurls",
+    "installed": true,
+    "bin_path": "/usr/local/bin/waybackurls",
+    "params": [
+      [
+        "domain",
+        "\"\""
+      ],
+      [
+        "get_versions",
+        "False"
+      ],
+      [
+        "no_subs",
+        "False"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "arjun",
+    "route": "/api/tools/arjun",
+    "binary": "arjun",
+    "installed": true,
+    "bin_path": "/usr/bin/arjun",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "method",
+        "\"GET\""
+      ],
+      [
+        "wordlist",
+        "\"\""
+      ],
+      [
+        "delay",
+        "0"
+      ],
+      [
+        "threads",
+        "25"
+      ],
+      [
+        "stable",
+        "False"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "paramspider",
+    "route": "/api/tools/paramspider",
+    "binary": "paramspider",
+    "installed": true,
+    "bin_path": "/usr/bin/paramspider",
+    "params": [
+      [
+        "domain",
+        "\"\""
+      ],
+      [
+        "level",
+        "2"
+      ],
+      [
+        "exclude",
+        "\"png,jpg,gif,jpeg,swf,woff,svg,pdf,css,ico\""
+      ],
+      [
+        "output",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "x8",
+    "route": "/api/tools/x8",
+    "binary": "x8",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "wordlist",
+        "\"/usr/share/wordlists/x8/params.txt\""
+      ],
+      [
+        "method",
+        "\"GET\""
+      ],
+      [
+        "body",
+        "\"\""
+      ],
+      [
+        "headers",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "jaeles",
+    "route": "/api/tools/jaeles",
+    "binary": "jaeles",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "signatures",
+        "\"\""
+      ],
+      [
+        "config",
+        "\"\""
+      ],
+      [
+        "threads",
+        "20"
+      ],
+      [
+        "timeout",
+        "20"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "dalfox",
+    "route": "/api/tools/dalfox",
+    "binary": "dalfox",
+    "installed": true,
+    "bin_path": "/usr/local/bin/dalfox",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "pipe_mode",
+        "False"
+      ],
+      [
+        "blind",
+        "False"
+      ],
+      [
+        "mining_dom",
+        "True"
+      ],
+      [
+        "mining_dict",
+        "True"
+      ],
+      [
+        "custom_payload",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "httpx",
+    "route": "/api/tools/httpx",
+    "binary": "httpx",
+    "installed": true,
+    "bin_path": "/usr/local/bin/httpx",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "probe",
+        "True"
+      ],
+      [
+        "tech_detect",
+        "False"
+      ],
+      [
+        "status_code",
+        "False"
+      ],
+      [
+        "content_length",
+        "False"
+      ],
+      [
+        "title",
+        "False"
+      ],
+      [
+        "web_server",
+        "False"
+      ],
+      [
+        "threads",
+        "50"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "anew",
+    "route": "/api/tools/anew",
+    "binary": "anew",
+    "installed": true,
+    "bin_path": "/usr/local/bin/anew",
+    "params": [
+      [
+        "input_data",
+        "\"\""
+      ],
+      [
+        "output_file",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "qsreplace",
+    "route": "/api/tools/qsreplace",
+    "binary": "qsreplace",
+    "installed": true,
+    "bin_path": "/usr/local/bin/qsreplace",
+    "params": [
+      [
+        "urls",
+        "\"\""
+      ],
+      [
+        "replacement",
+        "\"FUZZ\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "uro",
+    "route": "/api/tools/uro",
+    "binary": "uro",
+    "installed": true,
+    "bin_path": "/usr/local/bin/uro",
+    "params": [
+      [
+        "urls",
+        "\"\""
+      ],
+      [
+        "whitelist",
+        "\"\""
+      ],
+      [
+        "blacklist",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "http-framework",
+    "route": "/api/tools/http-framework",
+    "binary": "http-framework",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "action",
+        "\"request\""
+      ],
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "method",
+        "\"GET\""
+      ],
+      [
+        "data",
+        "{}"
+      ],
+      [
+        "headers",
+        "{}"
+      ],
+      [
+        "cookies",
+        "{}"
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "browser-agent",
+    "route": "/api/tools/browser-agent",
+    "binary": "browser-agent",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "action",
+        "\"navigate\""
+      ],
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "headless",
+        "True"
+      ],
+      [
+        "wait_time",
+        "5"
+      ],
+      [
+        "proxy_port",
+        ""
+      ],
+      [
+        "active_tests",
+        "False"
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "burpsuite-alternative",
+    "route": "/api/tools/burpsuite-alternative",
+    "binary": "burpsuite-alternative",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "scan_type",
+        "\"comprehensive\""
+      ],
+      [
+        "headless",
+        "True"
+      ],
+      [
+        "max_depth",
+        "3"
+      ],
+      [
+        "max_pages",
+        "50"
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "zap",
+    "route": "/api/tools/zap",
+    "binary": "zap",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "scan_type",
+        "\"baseline\""
+      ],
+      [
+        "api_key",
+        "\"\""
+      ],
+      [
+        "daemon",
+        "False"
+      ],
+      [
+        "port",
+        "\"8090\""
+      ],
+      [
+        "host",
+        "\"0.0.0.0\""
+      ],
+      [
+        "format",
+        "\"xml\""
+      ],
+      [
+        "output_file",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "wafw00f",
+    "route": "/api/tools/wafw00f",
+    "binary": "wafw00f",
+    "installed": true,
+    "bin_path": "/usr/bin/wafw00f",
+    "params": [
+      [
+        "target",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "fierce",
+    "route": "/api/tools/fierce",
+    "binary": "fierce",
+    "installed": true,
+    "bin_path": "/usr/bin/fierce",
+    "params": [
+      [
+        "domain",
+        "\"\""
+      ],
+      [
+        "dns_server",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "dnsenum",
+    "route": "/api/tools/dnsenum",
+    "binary": "dnsenum",
+    "installed": true,
+    "bin_path": "/usr/bin/dnsenum",
+    "params": [
+      [
+        "domain",
+        "\"\""
+      ],
+      [
+        "dns_server",
+        "\"\""
+      ],
+      [
+        "wordlist",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "api_fuzzer",
+    "route": "/api/tools/api_fuzzer",
+    "binary": "api_fuzzer",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "base_url",
+        "\"\""
+      ],
+      [
+        "endpoints",
+        "[]"
+      ],
+      [
+        "methods",
+        "[\"GET\", \"POST\", \"PUT\", \"DELETE\"]"
+      ],
+      [
+        "wordlist",
+        "\"/usr/share/wordlists/api/api-endpoints.txt\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "graphql_scanner",
+    "route": "/api/tools/graphql_scanner",
+    "binary": "graphql_scanner",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "endpoint",
+        "\"\""
+      ],
+      [
+        "introspection",
+        "True"
+      ],
+      [
+        "query_depth",
+        "10"
+      ],
+      [
+        "test_mutations",
+        "True"
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "jwt_analyzer",
+    "route": "/api/tools/jwt_analyzer",
+    "binary": "jwt_analyzer",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "jwt_token",
+        "\"\""
+      ],
+      [
+        "target_url",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "api_schema_analyzer",
+    "route": "/api/tools/api_schema_analyzer",
+    "binary": "api_schema_analyzer",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "schema_url",
+        "\"\""
+      ],
+      [
+        "schema_type",
+        "\"openapi\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "volatility3",
+    "route": "/api/tools/volatility3",
+    "binary": "volatility3",
+    "installed": true,
+    "bin_path": "/usr/local/bin/volatility3",
+    "params": [
+      [
+        "memory_file",
+        "\"\""
+      ],
+      [
+        "plugin",
+        "\"\""
+      ],
+      [
+        "output_file",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "foremost",
+    "route": "/api/tools/foremost",
+    "binary": "foremost",
+    "installed": true,
+    "bin_path": "/usr/bin/foremost",
+    "params": [
+      [
+        "input_file",
+        "\"\""
+      ],
+      [
+        "output_dir",
+        "\"/tmp/foremost_output\""
+      ],
+      [
+        "file_types",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "steghide",
+    "route": "/api/tools/steghide",
+    "binary": "steghide",
+    "installed": true,
+    "bin_path": "/usr/bin/steghide",
+    "params": [
+      [
+        "action",
+        "\"extract\""
+      ],
+      [
+        "cover_file",
+        "\"\""
+      ],
+      [
+        "embed_file",
+        "\"\""
+      ],
+      [
+        "passphrase",
+        "\"\""
+      ],
+      [
+        "output_file",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "exiftool",
+    "route": "/api/tools/exiftool",
+    "binary": "exiftool",
+    "installed": true,
+    "bin_path": "/usr/bin/exiftool",
+    "params": [
+      [
+        "file_path",
+        "\"\""
+      ],
+      [
+        "output_format",
+        "\"\""
+      ],
+      [
+        "tags",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "hashpump",
+    "route": "/api/tools/hashpump",
+    "binary": "hashpump",
+    "installed": false,
+    "bin_path": "",
+    "params": [
+      [
+        "signature",
+        "\"\""
+      ],
+      [
+        "data",
+        "\"\""
+      ],
+      [
+        "key_length",
+        "\"\""
+      ],
+      [
+        "append_data",
+        "\"\""
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  },
+  {
+    "tool": "hakrawler",
+    "route": "/api/tools/hakrawler",
+    "binary": "hakrawler",
+    "installed": true,
+    "bin_path": "/usr/bin/hakrawler",
+    "params": [
+      [
+        "url",
+        "\"\""
+      ],
+      [
+        "depth",
+        "2"
+      ],
+      [
+        "forms",
+        "True"
+      ],
+      [
+        "robots",
+        "True"
+      ],
+      [
+        "sitemap",
+        "True"
+      ],
+      [
+        "wayback",
+        "False"
+      ],
+      [
+        "additional_args",
+        "\"\""
+      ]
+    ],
+    "cmd_construction": []
+  }
+]

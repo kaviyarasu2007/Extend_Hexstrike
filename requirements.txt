@@ -1,0 +1,5 @@
+streamlit>=1.40.0
+pandas>=2.2.0
+plotly>=5.20.0
+requests>=2.31.0
+psutil>=5.9.0
