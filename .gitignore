@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+hexstrike-env/
+
+# Runtime & Logs
+*.log
+*.corrupt.*
+.env
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary Outputs
+*.tmp
+reports/

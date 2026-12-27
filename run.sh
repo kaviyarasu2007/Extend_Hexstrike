@@ -1,19 +1,16 @@
-#!/bin/bash
-# HexStrike AI Control Center - Linux/WSL Launcher
-echo "======================================================================"
-echo "          HexStrike AI - Radiant Offensive Control Center"
-echo "======================================================================"
+#!/usr/bin/env bash
+set -euo pipefail
 
-# Determine directory
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$DIR"
 
-# Activate venv if test or .venv exists
-if [ -d "test" ]; then
-    source test/bin/activate
-elif [ -d ".venv" ]; then
+export PYTHONUTF8=1
+export PYTHONIOENCODING=utf-8
+
+if [ -d ".venv" ]; then
+    # shellcheck disable=SC1091
     source .venv/bin/activate
 fi
 
-echo "[INFO] Starting Streamlit Dashboard..."
-streamlit run app.py --server.port 8501
+echo "[INFO] Launching HexStrike AI Control Center v7.0 on http://localhost:8501 ..."
+python3 -m streamlit run app.py --server.port 8501

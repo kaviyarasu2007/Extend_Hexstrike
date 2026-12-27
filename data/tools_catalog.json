@@ -1,0 +1,1068 @@
+﻿[
+    {
+        "tool":  "nmap",
+        "route":  "/api/tools/nmap",
+        "binary":  "nmap",
+        "params":  [
+                       "target",
+                       "scan_type",
+                       "ports",
+                       "additional_args",
+                       "use_recovery"
+                   ]
+    },
+    {
+        "tool":  "gobuster",
+        "route":  "/api/tools/gobuster",
+        "binary":  "gobuster",
+        "params":  [
+                       "url",
+                       "mode",
+                       "wordlist",
+                       "additional_args",
+                       "use_recovery"
+                   ]
+    },
+    {
+        "tool":  "nuclei",
+        "route":  "/api/tools/nuclei",
+        "binary":  "nuclei",
+        "params":  [
+                       "target",
+                       "severity",
+                       "tags",
+                       "template",
+                       "additional_args",
+                       "use_recovery"
+                   ]
+    },
+    {
+        "tool":  "prowler",
+        "route":  "/api/tools/prowler",
+        "binary":  "prowler",
+        "params":  [
+                       "provider",
+                       "profile",
+                       "region",
+                       "checks",
+                       "output_dir",
+                       "output_format",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "trivy",
+        "route":  "/api/tools/trivy",
+        "binary":  "trivy",
+        "params":  [
+                       "scan_type",
+                       "target",
+                       "output_format",
+                       "severity",
+                       "output_file",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "scout-suite",
+        "route":  "/api/tools/scout-suite",
+        "binary":  "scout",
+        "params":  [
+                       "provider",
+                       "profile",
+                       "report_dir",
+                       "services",
+                       "exceptions",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "cloudmapper",
+        "route":  "/api/tools/cloudmapper",
+        "binary":  "cloudmapper",
+        "params":  [
+                       "action",
+                       "account",
+                       "config",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "pacu",
+        "route":  "/api/tools/pacu",
+        "binary":  "pacu",
+        "params":  [
+                       "session_name",
+                       "modules",
+                       "data_services",
+                       "regions",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "kube-hunter",
+        "route":  "/api/tools/kube-hunter",
+        "binary":  "kube-hunter",
+        "params":  [
+                       "target",
+                       "remote",
+                       "cidr",
+                       "interface",
+                       "active",
+                       "report",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "kube-bench",
+        "route":  "/api/tools/kube-bench",
+        "binary":  "kube-bench",
+        "params":  [
+                       "targets",
+                       "version",
+                       "config_dir",
+                       "output_format",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "docker-bench-security",
+        "route":  "/api/tools/docker-bench-security",
+        "binary":  "docker-bench-security",
+        "params":  [
+                       "checks",
+                       "exclude",
+                       "output_file",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "clair",
+        "route":  "/api/tools/clair",
+        "binary":  "clair",
+        "params":  [
+                       "image",
+                       "config",
+                       "output_format",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "falco",
+        "route":  "/api/tools/falco",
+        "binary":  "timeout",
+        "params":  [
+                       "config_file",
+                       "rules_file",
+                       "output_format",
+                       "duration",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "checkov",
+        "route":  "/api/tools/checkov",
+        "binary":  "checkov",
+        "params":  [
+                       "directory",
+                       "framework",
+                       "check",
+                       "skip_check",
+                       "output_format",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "terrascan",
+        "route":  "/api/tools/terrascan",
+        "binary":  "terrascan",
+        "params":  [
+                       "scan_type",
+                       "iac_dir",
+                       "policy_type",
+                       "output_format",
+                       "severity",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "dirb",
+        "route":  "/api/tools/dirb",
+        "binary":  "dirb",
+        "params":  [
+                       "url",
+                       "wordlist",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "nikto",
+        "route":  "/api/tools/nikto",
+        "binary":  "nikto",
+        "params":  [
+                       "target",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "sqlmap",
+        "route":  "/api/tools/sqlmap",
+        "binary":  "sqlmap",
+        "params":  [
+                       "url",
+                       "data",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "metasploit",
+        "route":  "/api/tools/metasploit",
+        "binary":  "metasploit",
+        "params":  [
+                       "module",
+                       "options"
+                   ]
+    },
+    {
+        "tool":  "hydra",
+        "route":  "/api/tools/hydra",
+        "binary":  "hydra",
+        "params":  [
+                       "target",
+                       "service",
+                       "username",
+                       "username_file",
+                       "password",
+                       "password_file",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "john",
+        "route":  "/api/tools/john",
+        "binary":  "john",
+        "params":  [
+                       "hash_file",
+                       "wordlist",
+                       "format",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "wpscan",
+        "route":  "/api/tools/wpscan",
+        "binary":  "wpscan",
+        "params":  [
+                       "url",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "enum4linux",
+        "route":  "/api/tools/enum4linux",
+        "binary":  "enum4linux",
+        "params":  [
+                       "target",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "ffuf",
+        "route":  "/api/tools/ffuf",
+        "binary":  "ffuf",
+        "params":  [
+                       "url",
+                       "wordlist",
+                       "mode",
+                       "match_codes",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "netexec",
+        "route":  "/api/tools/netexec",
+        "binary":  "netexec",
+        "params":  [
+                       "target",
+                       "protocol",
+                       "username",
+                       "password",
+                       "hash",
+                       "module",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "amass",
+        "route":  "/api/tools/amass",
+        "binary":  "amass",
+        "params":  [
+                       "domain",
+                       "mode",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "hashcat",
+        "route":  "/api/tools/hashcat",
+        "binary":  "hashcat",
+        "params":  [
+                       "hash_file",
+                       "hash_type",
+                       "attack_mode",
+                       "wordlist",
+                       "mask",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "subfinder",
+        "route":  "/api/tools/subfinder",
+        "binary":  "subfinder",
+        "params":  [
+                       "domain",
+                       "silent",
+                       "all_sources",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "smbmap",
+        "route":  "/api/tools/smbmap",
+        "binary":  "smbmap",
+        "params":  [
+                       "target",
+                       "username",
+                       "password",
+                       "domain",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "rustscan",
+        "route":  "/api/tools/rustscan",
+        "binary":  "rustscan",
+        "params":  [
+                       "target",
+                       "ports",
+                       "ulimit",
+                       "batch_size",
+                       "timeout",
+                       "scripts",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "masscan",
+        "route":  "/api/tools/masscan",
+        "binary":  "masscan",
+        "params":  [
+                       "target",
+                       "ports",
+                       "rate",
+                       "interface",
+                       "router_mac",
+                       "source_ip",
+                       "banners",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "nmap-advanced",
+        "route":  "/api/tools/nmap-advanced",
+        "binary":  "nmap-advanced",
+        "params":  [
+                       "target",
+                       "scan_type",
+                       "ports",
+                       "timing",
+                       "nse_scripts",
+                       "os_detection",
+                       "version_detection",
+                       "aggressive",
+                       "stealth",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "autorecon",
+        "route":  "/api/tools/autorecon",
+        "binary":  "autorecon",
+        "params":  [
+                       "target",
+                       "output_dir",
+                       "port_scans",
+                       "service_scans",
+                       "heartbeat",
+                       "timeout",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "enum4linux-ng",
+        "route":  "/api/tools/enum4linux-ng",
+        "binary":  "enum4linux-ng",
+        "params":  [
+                       "target",
+                       "username",
+                       "password",
+                       "domain",
+                       "shares",
+                       "users",
+                       "groups",
+                       "policy",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "rpcclient",
+        "route":  "/api/tools/rpcclient",
+        "binary":  "rpcclient",
+        "params":  [
+                       "target",
+                       "username",
+                       "password",
+                       "domain",
+                       "commands",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "nbtscan",
+        "route":  "/api/tools/nbtscan",
+        "binary":  "nbtscan",
+        "params":  [
+                       "target",
+                       "verbose",
+                       "timeout",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "arp-scan",
+        "route":  "/api/tools/arp-scan",
+        "binary":  "arp-scan",
+        "params":  [
+                       "target",
+                       "interface",
+                       "local_network",
+                       "timeout",
+                       "retry",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "responder",
+        "route":  "/api/tools/responder",
+        "binary":  "responder",
+        "params":  [
+                       "interface",
+                       "analyze",
+                       "wpad",
+                       "force_wpad_auth",
+                       "fingerprint",
+                       "duration",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "volatility",
+        "route":  "/api/tools/volatility",
+        "binary":  "volatility",
+        "params":  [
+                       "memory_file",
+                       "plugin",
+                       "profile",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "msfvenom",
+        "route":  "/api/tools/msfvenom",
+        "binary":  "msfvenom",
+        "params":  [
+                       "payload",
+                       "format",
+                       "output_file",
+                       "encoder",
+                       "iterations",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "gdb",
+        "route":  "/api/tools/gdb",
+        "binary":  "gdb",
+        "params":  [
+                       "binary",
+                       "commands",
+                       "script_file",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "radare2",
+        "route":  "/api/tools/radare2",
+        "binary":  "radare2",
+        "params":  [
+                       "binary",
+                       "commands",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "binwalk",
+        "route":  "/api/tools/binwalk",
+        "binary":  "binwalk",
+        "params":  [
+                       "file_path",
+                       "extract",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "ropgadget",
+        "route":  "/api/tools/ropgadget",
+        "binary":  "ropgadget",
+        "params":  [
+                       "binary",
+                       "gadget_type",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "checksec",
+        "route":  "/api/tools/checksec",
+        "binary":  "checksec",
+        "params":  [
+                       "binary"
+                   ]
+    },
+    {
+        "tool":  "xxd",
+        "route":  "/api/tools/xxd",
+        "binary":  "xxd",
+        "params":  [
+                       "file_path",
+                       "offset",
+                       "length",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "strings",
+        "route":  "/api/tools/strings",
+        "binary":  "strings",
+        "params":  [
+                       "file_path",
+                       "min_len",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "objdump",
+        "route":  "/api/tools/objdump",
+        "binary":  "objdump",
+        "params":  [
+                       "binary",
+                       "disassemble",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "ghidra",
+        "route":  "/api/tools/ghidra",
+        "binary":  "ghidra",
+        "params":  [
+                       "binary",
+                       "project_name",
+                       "script_file",
+                       "analysis_timeout",
+                       "output_format",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "pwntools",
+        "route":  "/api/tools/pwntools",
+        "binary":  "pwntools",
+        "params":  [
+                       "script_content",
+                       "target_binary",
+                       "target_host",
+                       "target_port",
+                       "exploit_type",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "one-gadget",
+        "route":  "/api/tools/one-gadget",
+        "binary":  "one-gadget",
+        "params":  [
+                       "libc_path",
+                       "level",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "libc-database",
+        "route":  "/api/tools/libc-database",
+        "binary":  "libc-database",
+        "params":  [
+                       "action",
+                       "symbols",
+                       "libc_id",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "gdb-peda",
+        "route":  "/api/tools/gdb-peda",
+        "binary":  "gdb-peda",
+        "params":  [
+                       "binary",
+                       "commands",
+                       "attach_pid",
+                       "core_file",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "angr",
+        "route":  "/api/tools/angr",
+        "binary":  "angr",
+        "params":  [
+                       "binary",
+                       "script_content",
+                       "find_address",
+                       "avoid_addresses",
+                       "analysis_type",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "ropper",
+        "route":  "/api/tools/ropper",
+        "binary":  "ropper",
+        "params":  [
+                       "binary",
+                       "gadget_type",
+                       "quality",
+                       "arch",
+                       "search_string",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "pwninit",
+        "route":  "/api/tools/pwninit",
+        "binary":  "pwninit",
+        "params":  [
+                       "binary",
+                       "libc",
+                       "ld",
+                       "template_type",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "feroxbuster",
+        "route":  "/api/tools/feroxbuster",
+        "binary":  "feroxbuster",
+        "params":  [
+                       "url",
+                       "wordlist",
+                       "threads",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "dotdotpwn",
+        "route":  "/api/tools/dotdotpwn",
+        "binary":  "dotdotpwn",
+        "params":  [
+                       "target",
+                       "module",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "xsser",
+        "route":  "/api/tools/xsser",
+        "binary":  "xsser",
+        "params":  [
+                       "url",
+                       "params",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "wfuzz",
+        "route":  "/api/tools/wfuzz",
+        "binary":  "wfuzz",
+        "params":  [
+                       "url",
+                       "wordlist",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "dirsearch",
+        "route":  "/api/tools/dirsearch",
+        "binary":  "dirsearch",
+        "params":  [
+                       "url",
+                       "extensions",
+                       "wordlist",
+                       "threads",
+                       "recursive",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "katana",
+        "route":  "/api/tools/katana",
+        "binary":  "katana",
+        "params":  [
+                       "url",
+                       "depth",
+                       "js_crawl",
+                       "form_extraction",
+                       "output_format",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "gau",
+        "route":  "/api/tools/gau",
+        "binary":  "gau",
+        "params":  [
+                       "domain",
+                       "providers",
+                       "include_subs",
+                       "blacklist",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "waybackurls",
+        "route":  "/api/tools/waybackurls",
+        "binary":  "waybackurls",
+        "params":  [
+                       "domain",
+                       "get_versions",
+                       "no_subs",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "arjun",
+        "route":  "/api/tools/arjun",
+        "binary":  "arjun",
+        "params":  [
+                       "url",
+                       "method",
+                       "wordlist",
+                       "delay",
+                       "threads",
+                       "stable",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "paramspider",
+        "route":  "/api/tools/paramspider",
+        "binary":  "paramspider",
+        "params":  [
+                       "domain",
+                       "level",
+                       "exclude",
+                       "output",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "x8",
+        "route":  "/api/tools/x8",
+        "binary":  "x8",
+        "params":  [
+                       "url",
+                       "wordlist",
+                       "method",
+                       "body",
+                       "headers",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "jaeles",
+        "route":  "/api/tools/jaeles",
+        "binary":  "jaeles",
+        "params":  [
+                       "url",
+                       "signatures",
+                       "config",
+                       "threads",
+                       "timeout",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "dalfox",
+        "route":  "/api/tools/dalfox",
+        "binary":  "dalfox",
+        "params":  [
+                       "url",
+                       "pipe_mode",
+                       "blind",
+                       "mining_dom",
+                       "mining_dict",
+                       "custom_payload",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "httpx",
+        "route":  "/api/tools/httpx",
+        "binary":  "httpx",
+        "params":  [
+                       "target",
+                       "probe",
+                       "tech_detect",
+                       "status_code",
+                       "content_length",
+                       "title",
+                       "web_server",
+                       "threads",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "anew",
+        "route":  "/api/tools/anew",
+        "binary":  "anew",
+        "params":  [
+                       "input_data",
+                       "output_file",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "qsreplace",
+        "route":  "/api/tools/qsreplace",
+        "binary":  "qsreplace",
+        "params":  [
+                       "urls",
+                       "replacement",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "uro",
+        "route":  "/api/tools/uro",
+        "binary":  "uro",
+        "params":  [
+                       "urls",
+                       "whitelist",
+                       "blacklist",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "http-framework",
+        "route":  "/api/tools/http-framework",
+        "binary":  "http-framework",
+        "params":  [
+                       "action",
+                       "url",
+                       "method",
+                       "data",
+                       "headers",
+                       "cookies"
+                   ]
+    },
+    {
+        "tool":  "browser-agent",
+        "route":  "/api/tools/browser-agent",
+        "binary":  "browser-agent",
+        "params":  [
+                       "action",
+                       "url",
+                       "headless",
+                       "wait_time",
+                       "proxy_port",
+                       "active_tests"
+                   ]
+    },
+    {
+        "tool":  "burpsuite-alternative",
+        "route":  "/api/tools/burpsuite-alternative",
+        "binary":  "burpsuite-alternative",
+        "params":  [
+                       "target",
+                       "scan_type",
+                       "headless",
+                       "max_depth",
+                       "max_pages"
+                   ]
+    },
+    {
+        "tool":  "zap",
+        "route":  "/api/tools/zap",
+        "binary":  "zap",
+        "params":  [
+                       "target",
+                       "scan_type",
+                       "api_key",
+                       "daemon",
+                       "port",
+                       "host",
+                       "format",
+                       "output_file",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "wafw00f",
+        "route":  "/api/tools/wafw00f",
+        "binary":  "wafw00f",
+        "params":  [
+                       "target",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "fierce",
+        "route":  "/api/tools/fierce",
+        "binary":  "fierce",
+        "params":  [
+                       "domain",
+                       "dns_server",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "dnsenum",
+        "route":  "/api/tools/dnsenum",
+        "binary":  "dnsenum",
+        "params":  [
+                       "domain",
+                       "dns_server",
+                       "wordlist",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "api_fuzzer",
+        "route":  "/api/tools/api_fuzzer",
+        "binary":  "api_fuzzer",
+        "params":  [
+                       "base_url",
+                       "endpoints",
+                       "methods",
+                       "wordlist"
+                   ]
+    },
+    {
+        "tool":  "graphql_scanner",
+        "route":  "/api/tools/graphql_scanner",
+        "binary":  "graphql_scanner",
+        "params":  [
+                       "endpoint",
+                       "introspection",
+                       "query_depth",
+                       "test_mutations"
+                   ]
+    },
+    {
+        "tool":  "jwt_analyzer",
+        "route":  "/api/tools/jwt_analyzer",
+        "binary":  "jwt_analyzer",
+        "params":  [
+                       "jwt_token",
+                       "target_url"
+                   ]
+    },
+    {
+        "tool":  "api_schema_analyzer",
+        "route":  "/api/tools/api_schema_analyzer",
+        "binary":  "api_schema_analyzer",
+        "params":  [
+                       "schema_url",
+                       "schema_type"
+                   ]
+    },
+    {
+        "tool":  "volatility3",
+        "route":  "/api/tools/volatility3",
+        "binary":  "volatility3",
+        "params":  [
+                       "memory_file",
+                       "plugin",
+                       "output_file",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "foremost",
+        "route":  "/api/tools/foremost",
+        "binary":  "foremost",
+        "params":  [
+                       "input_file",
+                       "output_dir",
+                       "file_types",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "steghide",
+        "route":  "/api/tools/steghide",
+        "binary":  "steghide",
+        "params":  [
+                       "action",
+                       "cover_file",
+                       "embed_file",
+                       "passphrase",
+                       "output_file",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "exiftool",
+        "route":  "/api/tools/exiftool",
+        "binary":  "exiftool",
+        "params":  [
+                       "file_path",
+                       "output_format",
+                       "tags",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "hashpump",
+        "route":  "/api/tools/hashpump",
+        "binary":  "hashpump",
+        "params":  [
+                       "signature",
+                       "data",
+                       "key_length",
+                       "append_data",
+                       "additional_args"
+                   ]
+    },
+    {
+        "tool":  "hakrawler",
+        "route":  "/api/tools/hakrawler",
+        "binary":  "hakrawler",
+        "params":  [
+                       "url",
+                       "depth",
+                       "forms",
+                       "robots",
+                       "sitemap",
+                       "wayback",
+                       "additional_args"
+                   ]
+    }
+]
